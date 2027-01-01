@@ -2,12 +2,12 @@
 
 import { useEffect, useState } from "react";
 
-function useScrolled(threshold: 24): boolean {
+function useScrolled(threshold: number = 24): boolean {
   const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
     const updateScrollState = () => {
-      setIsScrolled(window.screenY > threshold);
+      setIsScrolled(window.scrollY > threshold);
     };
 
     updateScrollState();

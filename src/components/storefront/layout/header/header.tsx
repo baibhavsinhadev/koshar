@@ -8,7 +8,7 @@ import useScrolled from "@/hooks/use-scrolled";
 import Wordmark from "@/components/shared/wordmark";
 import DesktopNav from "./desktop-nav";
 import HeaderActions from "./header-actions";
-import { MobileNav } from "./mobile-nav";
+import MobileNav from "./mobile-nav";
 
 function Header() {
   const pathname = usePathname();
@@ -24,7 +24,7 @@ function Header() {
       className={cn(
         "sticky top-0 z-50 w-full",
         "h-(--koshar-header-height)",
-        "border-b transition-colors duration-300 ease-out",
+        "border-b transition-colors duration-150 ease-out",
         "motion-reduce:transition-none",
 
         isTransparent

@@ -25,7 +25,7 @@ interface MobileNavProps {
   isTransparent?: boolean;
 }
 
-export function MobileNav({ isTransparent = false }: MobileNavProps) {
+function MobileNav({ isTransparent = false }: MobileNavProps) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
 
@@ -168,3 +168,5 @@ export function MobileNav({ isTransparent = false }: MobileNavProps) {
     </Sheet>
   );
 }
+
+export default MobileNav;
