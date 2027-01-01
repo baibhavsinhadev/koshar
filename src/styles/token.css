@@ -1,0 +1,21 @@
+/* ---------- KOSHĀR — Brand Design Tokens ---------- */
+
+:root {
+  /* Core Brand Palette */
+  --koshar-canvas: #f4efe6;
+  --koshar-ink: #1a1918;
+  --koshar-neutral: #d8cfc2;
+  --koshar-accent: #23303d;
+  --koshar-foil: #9a8462;
+
+  /* Functional Colours */
+  --koshar-white: #faf7f2;
+  --koshar-muted-ink: #625c54;
+  --koshar-border: #91877a;
+
+  /* System Feedback */
+  --koshar-success: #365c45;
+  --koshar-warning: #8a5a20;
+  --koshar-error: #a13232;
+  --koshar-info: #36566e;
+}

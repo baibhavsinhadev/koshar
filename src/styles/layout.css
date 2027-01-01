@@ -1,0 +1,146 @@
+/* ---------- KOSHĀR — Responsive Layout System ---------- */
+
+:root {
+  /* Container Widths */
+  --koshar-container-max: 100rem;
+  --koshar-container-editorial: 75rem;
+  --koshar-container-narrow: 45rem;
+
+  /* Responsive Layout */
+  --koshar-gutter: 1.25rem;
+  --koshar-grid-gap: 1rem;
+  --koshar-grid-columns: 4;
+
+  /* Section Spacing */
+  --koshar-section-sm: 2.5rem;
+  --koshar-section-md: 4rem;
+  --koshar-section-lg: 6rem;
+
+  /* Component Spacing */
+  --koshar-space-xs: 0.5rem;
+  --koshar-space-sm: 1rem;
+  --koshar-space-md: 1.5rem;
+  --koshar-space-lg: 2rem;
+  --koshar-space-xl: 3rem;
+  --koshar-space-2xl: 4rem;
+  --koshar-space-3xl: 6rem;
+}
+
+/* Tablet */
+@media (min-width: 48rem) {
+  :root {
+    --koshar-gutter: 2rem;
+    --koshar-grid-gap: 1.5rem;
+    --koshar-grid-columns: 8;
+
+    --koshar-section-sm: 3rem;
+    --koshar-section-md: 6rem;
+    --koshar-section-lg: 8rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 64rem) {
+  :root {
+    --koshar-gutter: 4rem;
+    --koshar-grid-gap: 2rem;
+    --koshar-grid-columns: 12;
+
+    --koshar-section-sm: 4rem;
+    --koshar-section-md: 9rem;
+    --koshar-section-lg: 12rem;
+  }
+}
+
+/* ---------- Tailwind Spacing Registration ---------- */
+
+@theme inline {
+  --spacing-gutter: var(--koshar-gutter);
+  --spacing-grid-gap: var(--koshar-grid-gap);
+
+  --spacing-section-sm: var(--koshar-section-sm);
+  --spacing-section-md: var(--koshar-section-md);
+  --spacing-section-lg: var(--koshar-section-lg);
+
+  --spacing-brand-xs: var(--koshar-space-xs);
+  --spacing-brand-sm: var(--koshar-space-sm);
+  --spacing-brand-md: var(--koshar-space-md);
+  --spacing-brand-lg: var(--koshar-space-lg);
+  --spacing-brand-xl: var(--koshar-space-xl);
+  --spacing-brand-2xl: var(--koshar-space-2xl);
+  --spacing-brand-3xl: var(--koshar-space-3xl);
+
+  --container-brand: var(--koshar-container-max);
+  --container-editorial: var(--koshar-container-editorial);
+  --container-narrow: var(--koshar-container-narrow);
+}
+
+/* ---------- Layout Containers ---------- */
+
+@utility container-brand {
+  width: 100%;
+  max-width: var(--koshar-container-max);
+  margin-inline: auto;
+  padding-inline: var(--koshar-gutter);
+}
+
+@utility container-editorial {
+  width: 100%;
+  max-width: var(--koshar-container-editorial);
+  margin-inline: auto;
+  padding-inline: var(--koshar-gutter);
+}
+
+@utility container-narrow {
+  width: 100%;
+  max-width: var(--koshar-container-narrow);
+  margin-inline: auto;
+  padding-inline: var(--koshar-gutter);
+}
+
+@utility container-fluid {
+  width: 100%;
+  padding-inline: var(--koshar-gutter);
+}
+
+/* ---------- Editorial Grid ---------- */
+
+@utility grid-editorial {
+  display: grid;
+  grid-template-columns: repeat(var(--koshar-grid-columns), minmax(0, 1fr));
+  gap: var(--koshar-grid-gap);
+}
+
+/* ---------- Section Rhythm ---------- */
+
+@utility section-sm {
+  padding-block: var(--koshar-section-sm);
+}
+
+@utility section-md {
+  padding-block: var(--koshar-section-md);
+}
+
+@utility section-lg {
+  padding-block: var(--koshar-section-lg);
+}
+
+/* ---------- Vertical Content Stacks ---------- */
+
+@utility stack-sm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--koshar-space-sm);
+}
+
+@utility stack-md {
+  display: flex;
+  flex-direction: column;
+  gap: var(--koshar-space-lg);
+}
+
+@utility stack-lg {
+  display: flex;
+  flex-direction: column;
+  gap: var(--koshar-space-xl);
+}
