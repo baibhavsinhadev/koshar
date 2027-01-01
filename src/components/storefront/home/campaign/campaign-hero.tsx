@@ -1,6 +1,7 @@
 import { FEATURED_CAMPAIGN } from "@/config/campaign";
 import CampaignHeading from "./campaign-heading";
 import CampaignCTA from "./campaign-cta";
+import CampaignMedia from "./campaign-media";
 
 function CampaignHero() {
   return (
@@ -16,7 +17,7 @@ function CampaignHero() {
       ].join(" ")}
     >
       <div aria-hidden="true" className="absolute inset-0 z-0 bg-signature">
-        {/* Responsive imagery — Task 4 */}
+        <CampaignMedia />
       </div>
 
       <div
@@ -25,7 +26,7 @@ function CampaignHero() {
           "pointer-events-none",
           "absolute inset-0 z-10",
           "bg-linear-to-b",
-          "from-black/30 via-transparent to-black/40",
+          "from-black/55 via-black/40 to-black/65",
         ].join(" ")}
       />
 

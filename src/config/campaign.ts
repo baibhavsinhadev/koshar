@@ -11,4 +11,16 @@ export const FEATURED_CAMPAIGN = {
   index: "01 / Campaign",
 
   cta: { label: "Explore the Edition", href: "/editorial" },
+
+  imagery: {
+    desktop: {
+      src: "/images/campaigns/edition-01/hero-desktop.webp",
+      position: "center 45%",
+    },
+
+    mobile: {
+      src: "/images/campaigns/edition-01/hero-mobile.webp",
+      position: "center center",
+    },
+  },
 } as const;
