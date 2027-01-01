@@ -4,8 +4,9 @@
 
 @import "./token.css";
 @import "./typography.css";
+@import "./layout.css";
 
-@custom-variant dark (&:is(.dark *));
+@custom-variant dark (&: is(.dark *));
 
 /* ---------- Tailwind CSS — Theme Registration ---------- */
 
