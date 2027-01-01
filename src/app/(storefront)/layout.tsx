@@ -4,6 +4,7 @@ import { SkipLink } from "@/components/shared/skip-link";
 
 import Header from "@/components/storefront/layout/header/header";
 import StorefrontHydration from "@/components/storefront/layout/storefront-hydration";
+import Footer from "@/components/storefront/layout/footer/footer";
 
 interface StorefrontLayoutProps {
   children: ReactNode;
@@ -20,7 +21,7 @@ export default function StorefrontLayout({ children }: StorefrontLayoutProps) {
         {children}
       </main>
 
-      {/* Global Footer */}
+      <Footer />
     </div>
   );
 }
