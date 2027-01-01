@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 import { STOREFRONT_CONFIG } from "@/config/storefront";
 import useScrolled from "@/hooks/use-scrolled";
 import Wordmark from "@/components/shared/wordmark";
+import DesktopNav from "./desktop-nav";
 
 function Header() {
   const pathname = usePathname();
@@ -41,13 +42,13 @@ function Header() {
         <div
           className={cn(
             "grid h-full items-center",
-            "grid-cols-[1fr_auto_1fr]",
+            "grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]",
             "gap-4",
           )}
         >
           {/* Left — Desktop Navigation / Mobile Menu */}
           <div className="flex min-w-0 items-center justify-start">
-            {/* Task 4 and Task 7 */}
+            <DesktopNav isTransparent={isTransparent} />
           </div>
 
           {/* Center — Brand Wordmark */}
