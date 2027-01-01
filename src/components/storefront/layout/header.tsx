@@ -8,6 +8,7 @@ import useScrolled from "@/hooks/use-scrolled";
 import Wordmark from "@/components/shared/wordmark";
 import DesktopNav from "./desktop-nav";
 import HeaderActions from "./header-actions";
+import { MobileNav } from "./mobile-nav";
 
 function Header() {
   const pathname = usePathname();
@@ -50,6 +51,7 @@ function Header() {
           {/* Left — Desktop Navigation / Mobile Menu */}
           <div className="flex min-w-0 items-center justify-start">
             <DesktopNav isTransparent={isTransparent} />
+            <MobileNav isTransparent={isTransparent} />
           </div>
 
           {/* Center — Brand Wordmark */}
