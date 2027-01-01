@@ -8,10 +8,11 @@
 /* ---------- Tailwind CSS — Theme Registration ---------- */
 
 @theme inline {
-  /* Typography — Temporary until Task 2 */
-  --font-heading: var(--font-geist-sans, Arial, sans-serif);
-  --font-sans: var(--font-geist-sans, Arial, sans-serif);
-  --font-mono: var(--font-geist-mono, monospace);
+  /* KOSHĀR — Typography Families */
+  --font-heading: var(--font-koshar-editorial), Georgia, serif;
+  --font-editorial: var(--font-koshar-editorial), Georgia, serif;
+  --font-sans: var(--font-koshar-interface), Arial, sans-serif;
+  --font-mono: var(--font-koshar-technical), monospace;
 
   /* Core Brand Colours */
   --color-canvas: var(--koshar-canvas);
