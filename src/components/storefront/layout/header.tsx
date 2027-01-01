@@ -7,6 +7,7 @@ import { STOREFRONT_CONFIG } from "@/config/storefront";
 import useScrolled from "@/hooks/use-scrolled";
 import Wordmark from "@/components/shared/wordmark";
 import DesktopNav from "./desktop-nav";
+import CurrencySelector from "./currency-selector";
 
 function Header() {
   const pathname = usePathname();
@@ -58,7 +59,10 @@ function Header() {
 
           {/* Right — Currency, Account and Bag */}
           <div className="flex min-w-0 items-center justify-end">
-            {/* Task 5 and Task 6 */}
+            <CurrencySelector
+              isTransparent={isTransparent}
+              className="hidden xl:inline-flex"
+            />
           </div>
         </div>
       </div>
