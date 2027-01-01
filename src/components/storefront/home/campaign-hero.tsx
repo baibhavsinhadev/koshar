@@ -1,4 +1,5 @@
 import { FEATURED_CAMPAIGN } from "@/config/campaign";
+import CampaignHeading from "./campaign-heading";
 
 function CampaignHero() {
   return (
@@ -35,21 +36,17 @@ function CampaignHero() {
           "pt-(--koshar-header-height)",
         ].join(" ")}
       >
-        <div className="flex flex-col items-center gap-6 py-16 text-center">
-          <span className="type-label text-neutral">
-            {FEATURED_CAMPAIGN.label}
-          </span>
-
-          <h1 id="campaign-heading" className="type-display text-canvas">
-            {FEATURED_CAMPAIGN.title}
-          </h1>
-
-          <p className="type-prose text-neutral">
-            {FEATURED_CAMPAIGN.description}
-          </p>
+        <div className="flex w-full flex-col items-center gap-8 py-16 md:py-24">
+          <CampaignHeading />
 
           {/* Campaign CTA — Task 3 */}
         </div>
+      </div>
+
+      <div className="container-brand relative z-20 pb-6 md:pb-8">
+        <span className="type-meta uppercase text-neutral">
+          {FEATURED_CAMPAIGN.index}
+        </span>
       </div>
     </section>
   );
