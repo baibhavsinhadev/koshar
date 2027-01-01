@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 
 import { SkipLink } from "@/components/shared/skip-link";
 
-import Header from "@/components/storefront/layout/header";
+import Header from "@/components/storefront/layout/header/header";
 import StorefrontHydration from "@/components/storefront/layout/storefront-hydration";
 
 interface StorefrontLayoutProps {
