@@ -1,6 +1,6 @@
 export default function HomePage() {
   return (
-    <section className="container-brand section-lg min-h-[200vh]">
+    <section className="container-brand section-lg bg-signature text-canvas">
       <div className="stack-md items-center text-center">
         <span className="type-label text-muted-ink">Edition 01 - 2027</span>
         <h1 className="type-display">KOSHĀR</h1>

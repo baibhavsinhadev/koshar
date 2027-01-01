@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { STOREFRONT_CONFIG } from "@/config/storefront";
 import useScrolled from "@/hooks/use-scrolled";
+import Wordmark from "@/components/shared/wordmark";
 
 function Header() {
   const pathname = usePathname();
@@ -50,7 +51,9 @@ function Header() {
           </div>
 
           {/* Center — Brand Wordmark */}
-          <div className="flex items-center justify-center">{/* Task 3 */}</div>
+          <div className="flex items-center justify-center">
+            <Wordmark className={cn(isTransparent && "focus-on-dark")} />
+          </div>
 
           {/* Right — Currency, Account and Bag */}
           <div className="flex min-w-0 items-center justify-end">
