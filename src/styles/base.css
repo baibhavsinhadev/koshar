@@ -1,0 +1,160 @@
+/* ---------- KOSHĀR — Global Base Styles ---------- */
+
+@layer base {
+  /* Universal Defaults */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  /* Document */
+  html {
+    @apply font-sans;
+
+    min-height: 100%;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Application */
+  body {
+    @apply bg-background text-foreground;
+
+    min-height: 100vh;
+    min-height: 100dvh;
+    margin: 0;
+  }
+
+  /* Text Selection */
+  ::selection {
+    background-color: var(--koshar-accent);
+    color: var(--koshar-canvas);
+  }
+
+  /* Links */
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  /* Media */
+  img,
+  picture,
+  video,
+  canvas {
+    display: block;
+    max-width: 100%;
+  }
+
+  img,
+  video {
+    height: auto;
+  }
+
+  /* Interactive Elements */
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+
+  /* Form Elements */
+  input,
+  textarea,
+  select {
+    accent-color: var(--koshar-accent);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--koshar-muted-ink);
+    opacity: 1;
+  }
+
+  textarea {
+    resize: vertical;
+  }
+
+  /* Horizontal Dividers */
+  hr {
+    border: 0;
+    border-top: 1px solid var(--koshar-neutral);
+  }
+
+  /* Technical Content */
+  code,
+  kbd,
+  samp,
+  pre {
+    @apply font-mono;
+  }
+
+  pre {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
+
+/* ---------- KOSHĀR - Visual Utilities ---------- */
+
+/* Editorial Divider */
+@utility divider-editorial {
+  width: 100%;
+  height: 1px;
+  background-color: var(--koshar-neutral);
+}
+
+/* Decorative Foil Detail */
+@utility divider-foil {
+  width: 3rem;
+  height: 1px;
+  background-color: var(--koshar-foil);
+}
+
+/* Media Containers */
+@utility media-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@utility media-contain {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Editorial Text Links */
+@utility link-editorial {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.3em;
+}
+
+/* Scrollbar Visibility — Optional */
+@utility scrollbar-hidden {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

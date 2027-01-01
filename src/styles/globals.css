@@ -2,9 +2,11 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
+/* KOSHĀR Design System */
 @import "./token.css";
 @import "./typography.css";
 @import "./layout.css";
+@import "./base.css";
 
 @custom-variant dark (&: is(.dark *));
 
@@ -154,20 +156,4 @@
 
   --sidebar-border: var(--koshar-neutral);
   --sidebar-ring: var(--koshar-accent);
-}
-
-/* ---------- Global Base Styles ---------- */
-
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
-  }
-
-  html {
-    @apply font-sans;
-  }
-
-  body {
-    @apply bg-background text-foreground;
-  }
 }
