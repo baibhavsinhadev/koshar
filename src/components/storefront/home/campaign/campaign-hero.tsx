@@ -1,5 +1,6 @@
 import { FEATURED_CAMPAIGN } from "@/config/campaign";
 import CampaignHeading from "./campaign-heading";
+import CampaignCTA from "./campaign-cta";
 
 function CampaignHero() {
   return (
@@ -38,8 +39,7 @@ function CampaignHero() {
       >
         <div className="flex w-full flex-col items-center gap-8 py-16 md:py-24">
           <CampaignHeading />
-
-          {/* Campaign CTA — Task 3 */}
+          <CampaignCTA />
         </div>
       </div>
 
