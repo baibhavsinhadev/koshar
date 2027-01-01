@@ -24,6 +24,9 @@
   --koshar-space-xl: 3rem;
   --koshar-space-2xl: 4rem;
   --koshar-space-3xl: 6rem;
+
+  --koshar-header-height: 4rem;
+  --koshar-scroll-offset: calc(var(--koshar-header-height) + 1rem);
 }
 
 /* Tablet */
@@ -36,6 +39,8 @@
     --koshar-section-sm: 3rem;
     --koshar-section-md: 6rem;
     --koshar-section-lg: 8rem;
+
+    --koshar-header-height: 4.5rem;
   }
 }
 
@@ -49,6 +54,8 @@
     --koshar-section-sm: 4rem;
     --koshar-section-md: 9rem;
     --koshar-section-lg: 12rem;
+
+    --koshar-header-height: 5.5rem;
   }
 }
 

@@ -2,6 +2,8 @@ import type { ReactNode } from "react";
 
 import { SkipLink } from "@/components/shared/skip-link";
 
+import Header from "@/components/storefront/layout/header";
+
 interface StorefrontLayoutProps {
   children: ReactNode;
 }
@@ -11,7 +13,7 @@ export default function StorefrontLayout({ children }: StorefrontLayoutProps) {
     <div data-layout="storefront" className="flex min-h-dvh flex-col">
       <SkipLink />
 
-      {/* Global Header */}
+      <Header />
 
       <main id="main-content" tabIndex={-1} className="flex-1">
         {children}
