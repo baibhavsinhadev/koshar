@@ -1,7 +1,11 @@
 import { FEATURED_CAMPAIGN } from "@/config/campaign";
+import { CAMPAIGN_MOTION } from "@/config/motion";
+
 import CampaignHeading from "./campaign-heading";
 import CampaignCTA from "./campaign-cta";
 import CampaignMedia from "./campaign-media";
+
+import EditorialReveal from "@/components/shared/editorial-reveal";
 
 function CampaignHero() {
   return (
@@ -40,7 +44,10 @@ function CampaignHero() {
       >
         <div className="flex w-full flex-col items-center gap-8 py-16 md:py-24">
           <CampaignHeading />
-          <CampaignCTA />
+
+          <EditorialReveal delay={CAMPAIGN_MOTION.delays.cta}>
+            <CampaignCTA />
+          </EditorialReveal>
         </div>
       </div>
 
