@@ -22,30 +22,35 @@ function Header() {
       data-slot="storefront-header"
       data-state={isTransparent ? "transparent" : "solid"}
       className={cn(
-        "sticky top-0 z-50 w-full",
+        "sticky top-0 z-50 isolate w-full",
         "h-(--koshar-header-height)",
-        "border-b transition-colors duration-150 ease-out",
+        "transition-colors duration-250",
+        "ease-[cubic-bezier(0.22,1,0.36,1)]",
         "motion-reduce:transition-none",
-
-        isTransparent
-          ? [
-              "border-transparent",
-              "bg-transparent text-canvas",
-              "-mb-(--koshar-header-height)",
-            ]
-          : [
-              "border-neutral",
-              "bg-canvas text-ink",
-              isHomepage && "-mb-(--koshar-header-height)",
-            ],
+        isHomepage && "-mb-(--koshar-header-height)",
+        isTransparent ? "text-canvas" : "text-ink",
       )}
     >
-      <div className="container-brand h-full">
+      <div
+        aria-hidden="true"
+        className={cn(
+          "pointer-events-none absolute inset-0",
+          "bg-canvas border-b border-neutral",
+          "transition-opacity duration-350",
+          "ease-[cubic-bezier(0.22,1,0.36,1)]",
+          "motion-reduce:transition-none",
+
+          isTransparent ? "opacity-0" : "opacity-100",
+        )}
+      />
+
+      {/* Navigation Content */}
+      <div className="container-brand relative z-10 h-full">
         <div
           className={cn(
             "grid h-full items-center",
             "grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]",
-            "gap-4",
+            "gap-1 sm:gap-4",
           )}
         >
           {/* Left — Desktop Navigation / Mobile Menu */}
