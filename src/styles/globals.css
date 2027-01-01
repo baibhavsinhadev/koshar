@@ -9,7 +9,7 @@
 @import "./base.css";
 @import "./accessibility.css";
 
-@custom-variant dark (&: is(.dark *));
+@custom-variant dark (&:is(.dark *));
 
 /* ---------- Tailwind CSS — Theme Registration ---------- */
 
