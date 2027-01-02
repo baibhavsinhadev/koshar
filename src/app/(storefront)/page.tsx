@@ -1,6 +1,9 @@
-import CampaignHero from "@/components/storefront/home/campaign/campaign-hero";
-import BrandThesis from "@/components/storefront/home/brand-thesis/brand-thesis";
-import FeaturedProducts from "@/components/storefront/home/featured-products";
+import {
+  BrandThesis,
+  CampaignHero,
+  FeaturedProducts,
+  ShopByCategory,
+} from "@/components/storefront/home";
 
 export default function HomePage() {
   return (
@@ -8,6 +11,7 @@ export default function HomePage() {
       <CampaignHero />
       <BrandThesis />
       <FeaturedProducts />
+      <ShopByCategory />
     </>
   );
 }
