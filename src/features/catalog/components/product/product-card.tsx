@@ -3,7 +3,7 @@ import Image from "next/image";
 
 import { cn } from "@/lib/utils";
 
-import type { Product } from "../types";
+import type { Product } from "../../types";
 
 import {
   formatPrice,
@@ -12,9 +12,9 @@ import {
   getProductPriceRange,
   isProductAvailable,
   isProductOnSale,
-} from "../utils";
+} from "../../utils";
 
-import { PRODUCT_TYPES } from "../constants";
+import { PRODUCT_TYPES } from "../../constants";
 
 interface ProductCardProps {
   product: Product;

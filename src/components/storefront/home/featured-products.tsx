@@ -2,7 +2,7 @@ import Link from "next/link";
 
 import { cn } from "@/lib/utils";
 
-import ProductCard from "@/features/catalog/components/product-card";
+import ProductCard from "@/features/catalog/components/product/product-card";
 
 import { FEATURED_PRODUCTS } from "@/features/catalog/mocks";
 
