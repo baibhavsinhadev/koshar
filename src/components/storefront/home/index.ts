@@ -5,3 +5,4 @@ export { default as ShopByCategory } from "./category/shop-by-category";
 export { default as Craftsmanship } from "./craftsmanship";
 export { default as SeasonalCollection } from "./seasonal-collection";
 export { default as BrandPromise } from "./brand-promise";
+export { default as Newsletter } from "./newsletter";
