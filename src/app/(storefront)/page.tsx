@@ -3,6 +3,7 @@ import {
   CampaignHero,
   Craftsmanship,
   FeaturedProducts,
+  SeasonalCollection,
   ShopByCategory,
 } from "@/components/storefront/home";
 
@@ -14,6 +15,7 @@ export default function HomePage() {
       <FeaturedProducts />
       <ShopByCategory />
       <Craftsmanship />
+      <SeasonalCollection />
     </>
   );
 }

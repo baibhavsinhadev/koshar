@@ -3,3 +3,4 @@ export { default as BrandThesis } from "./brand-thesis/brand-thesis";
 export { default as FeaturedProducts } from "./featured-products";
 export { default as ShopByCategory } from "./category/shop-by-category";
 export { default as Craftsmanship } from "./craftsmanship";
+export { default as SeasonalCollection } from "./seasonal-collection";
