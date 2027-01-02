@@ -31,3 +31,13 @@ export const CURRENCY_CONFIG = {
     locale: "en-GB",
   },
 } as const satisfies Record<Currency, CurrencyDefinition>;
+
+export const EXCHANGE_RATE_CONFIG = {
+  provider: "frankfurter",
+  endpoint: "https://api.frankfurter.dev/v2/rates",
+  baseCurrency: "INR",
+  cacheDuration: 60 * 60 * 24,
+  requestTimeout: 8000,
+} as const;
+
+export const SUPPORTED_CURRENCIES = Object.keys(CURRENCY_CONFIG) as Currency[];
