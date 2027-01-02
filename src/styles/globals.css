@@ -3,11 +3,12 @@
 @import "shadcn/tailwind.css";
 
 /* KOSHĀR Design System */
+@import "./accessibility.css";
+@import "./base.css";
+@import "./layout.css";
+@import "./motion.css";
 @import "./token.css";
 @import "./typography.css";
-@import "./layout.css";
-@import "./base.css";
-@import "./accessibility.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -157,4 +158,8 @@
 
   --sidebar-border: var(--koshar-neutral);
   --sidebar-ring: var(--koshar-accent);
+}
+
+::-webkit-scrollbar {
+  display: none;
 }

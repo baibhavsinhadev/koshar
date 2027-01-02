@@ -5,14 +5,14 @@ import "@/styles/globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "KOSHAR - The Art of Indian Textiles",
-    template: "%s | KOSHAR",
+    default: "KOSHĀR - The Art of Indian Textiles",
+    template: "%s | KOSHĀR",
   },
 
   description:
     "An exploration of Indian textile heritage, craftmanship and contemporary form.",
 
-  applicationName: "KOSHAR",
+  applicationName: "KOSHĀR",
 };
 
 export default function RootLayout({
