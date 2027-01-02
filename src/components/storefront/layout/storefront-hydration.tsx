@@ -6,7 +6,12 @@ import useCurrencyStore from "@/stores/currency-store";
 
 function StorefrontHydration() {
   useEffect(() => {
-    void useCurrencyStore.persist.rehydrate();
+    async function initializeCurrency() {
+      await useCurrencyStore.persist.rehydrate();
+      await useCurrencyStore.getState().loadExchangeRates();
+    }
+
+    void initializeCurrency;
   }, []);
 
   return null;
