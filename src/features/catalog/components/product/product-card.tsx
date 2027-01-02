@@ -3,18 +3,19 @@ import Image from "next/image";
 
 import { cn } from "@/lib/utils";
 
-import type { Product } from "../../types";
+import ProductPrice from "./product-price";
+
+import { Product } from "@/features/catalog/types";
 
 import {
-  formatPrice,
   getDisplayVariant,
   getPrimaryImage,
   getProductPriceRange,
   isProductAvailable,
   isProductOnSale,
-} from "../../utils";
+} from "@/features/catalog/utils";
 
-import { PRODUCT_TYPES } from "../../constants";
+import { PRODUCT_TYPES } from "@/features/catalog/constants";
 
 interface ProductCardProps {
   product: Product;
@@ -41,12 +42,6 @@ function ProductCard({
       : product.isNewArrival
         ? "New"
         : null;
-
-  const formattedPrice = priceRange
-    ? priceRange.hasRange
-      ? `From ${formatPrice(priceRange.min, product.currency)}`
-      : formatPrice(priceRange.min, product.currency)
-    : "Price Unavailable";
 
   return (
     <article
@@ -113,19 +108,14 @@ function ProductCard({
             {product.name}
           </h3>
 
-          <div
-            data-slot="product-card-price"
-            className="flex flex-wrap items-center gap-x-2 gap-y-1"
-          >
-            <span className="text-sm font-medium">{formattedPrice}</span>
-
-            {isOnSale &&
-              !priceRange?.hasRange &&
-              variant?.compareAtPrice != null && (
-                <span className="text-xs text-muted-foreground line-through">
-                  {formatPrice(variant.compareAtPrice, product.currency)}
-                </span>
-              )}
+          <div data-slot="product-card-price">
+            <ProductPrice
+              price={priceRange?.min ?? null}
+              compareAtPrice={
+                isOnSale ? (variant?.compareAtPrice ?? null) : null
+              }
+              hasRange={priceRange?.hasRange ?? false}
+            />
           </div>
 
           {variant && (
