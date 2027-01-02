@@ -1,6 +1,17 @@
 import { CURRENCY_MINOR_UNIT_FACTOR } from "../constants";
 
-import type { ProductCurrency } from "../types";
+import type { Currency } from "@/config/storefront";
+import type { ExchangeRateSnapshot } from "@/types/currency";
+
+import convertCurrency from "@/lib/currency/convert-currency";
+import formatCurrency from "@/lib/currency/format-currency";
+
+export interface DisplayPrice {
+  amount: number;
+  currency: Currency;
+  formatted: string;
+  isFallback: boolean;
+}
 
 export function toMinorUnits(amount: number): number {
   return Math.round(amount * CURRENCY_MINOR_UNIT_FACTOR);
@@ -12,14 +23,24 @@ export function fromMinorUnits(amount: number): number {
 
 export function formatPrice(
   amount: number,
-  currency: ProductCurrency = "INR",
+  currency: Currency = "INR",
 ): string {
-  return new Intl.NumberFormat("en-IN", {
-    style: "currency",
-    currency,
-    minimumFractionDigits: 0,
-    maximumFractionDigits: 2,
-  }).format(fromMinorUnits(amount));
+  return formatCurrency(fromMinorUnits(amount), currency);
+}
+
+export function getDisplayPrice(
+  amount: number,
+  targetCurrency: Currency,
+  snapshot: ExchangeRateSnapshot | null,
+): DisplayPrice {
+  const baseAmount = fromMinorUnits(amount);
+
+  const converted = convertCurrency(baseAmount, targetCurrency, snapshot);
+
+  return {
+    ...converted,
+    formatted: formatCurrency(converted.amount, converted.currency),
+  };
 }
 
 export function calculateDiscountPercentage(
