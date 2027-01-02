@@ -2,9 +2,9 @@ import Link from "next/link";
 
 import { cn } from "@/lib/utils";
 
-import ProductCard from "./product-card";
+import ProductCard from "@/features/catalog/components/product-card";
 
-import { FEATURED_PRODUCTS } from "../mocks";
+import { FEATURED_PRODUCTS } from "@/features/catalog/mocks";
 
 interface FeaturedProductsProps {
   className?: string;

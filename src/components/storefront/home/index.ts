@@ -1,0 +1,4 @@
+export { default as CampaignHero } from "./campaign/campaign-hero";
+export { default as BrandThesis } from "./brand-thesis/brand-thesis";
+export { default as FeaturedProducts } from "./featured-products";
+export { default as ShopByCategory } from "./category/shop-by-category";
