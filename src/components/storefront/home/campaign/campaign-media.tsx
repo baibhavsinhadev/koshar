@@ -1,3 +1,4 @@
+/* eslint-disable jsx-a11y/alt-text */
 import { FEATURED_CAMPAIGN } from "@/config/campaign";
 import { getImageProps } from "next/image";
 
