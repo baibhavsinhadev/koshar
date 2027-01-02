@@ -1,4 +1,5 @@
 import {
+  BrandPromise,
   BrandThesis,
   CampaignHero,
   Craftsmanship,
@@ -16,6 +17,7 @@ export default function HomePage() {
       <ShopByCategory />
       <Craftsmanship />
       <SeasonalCollection />
+      <BrandPromise />
     </>
   );
 }
