@@ -14,12 +14,12 @@ export const FEATURED_CAMPAIGN = {
 
   imagery: {
     desktop: {
-      src: "/images/campaigns/edition-01/hero-desktop.webp",
+      src: "/images/campaigns/hero-desktop.webp",
       position: "center 45%",
     },
 
     mobile: {
-      src: "/images/campaigns/edition-01/hero-mobile.webp",
+      src: "/images/campaigns/hero-mobile.webp",
       position: "center center",
     },
   },
